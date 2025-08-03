@@ -1,0 +1,15 @@
+<h2 mat-dialog-title>ABAC - Attribute-Based Access Control</h2>
+<mat-dialog-content class="mat-typography">
+  <h3>ABAC is a control system where access is determined by attributes associated with users as well as resource and environment attributes. It differs from RBAC in that now the condition for accessing the document is given by certain attributes that are checked in real time, but not by general rules. For example the device from which the user tried to access the resource.</h3>
+  <img src="assets/ABAC.png"style="display: block; margin-left: auto; margin-right: auto">
+    <h3>In our application we consider the two main attributes cases:
+        <ul>
+            <li>User: In our system we consider the network and the device from which the user connected</li>
+            <li>Document: In our system we added the projects in which the accesed resource is assinged</li>
+          </ul>  
+    </h3>
+
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-raised-button mat-dialog-close color="primary">Ok</button>
+</mat-dialog-actions>

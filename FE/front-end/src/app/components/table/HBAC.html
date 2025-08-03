@@ -1,0 +1,15 @@
+<h2 mat-dialog-title>HBAC - History-Based Access Control</h2>
+<mat-dialog-content class="mat-typography">
+  <h3>HBAC is a control system that takes history into account activities of each user to determine individual access to resources. It is usually integrated together with other control systems.</h3>
+  <img src="assets/HBAC.png"style="display: block; margin-left: auto; margin-right: auto">
+    <h3>In our application we consider 2 scenario based on what we select in UI:
+        <ul>
+            <li>Flag: restriction based on flags recived by the user. For example, these flags can be obtained by violating the organization's policies</li>
+            <li>Activity: restriction based on important log activities of an user. For example an extra step of verification can be introduced into the system if the user has accesed to many sensitive documents into a defined period of time or if the user has changed his password recently</li>
+          </ul>  
+    </h3>
+
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-raised-button mat-dialog-close color="primary">Ok</button>
+</mat-dialog-actions>

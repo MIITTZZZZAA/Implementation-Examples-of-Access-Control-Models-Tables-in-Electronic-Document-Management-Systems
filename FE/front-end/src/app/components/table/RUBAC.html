@@ -1,0 +1,15 @@
+<h2 mat-dialog-title>RuBAC - Rule Based Access Control</h2>
+<mat-dialog-content class="mat-typography">
+  <h3>RuBAC is access control model present in organizations that have rules specific to the conditions under which a certain type of access is granted (Eg. an employee has the possibility to edit a file only if it has a certain permission within the system).</h3>
+    <img src="assets/PBAC.png"style="display: block; margin-left: auto; margin-right: auto">
+      <h3>In our system we consider:
+          <ul>
+              <li>Permission: same case like in the example above</li>
+              <li>Others: other rules, this kind of scenarios differs from one rule to another (eg. a rule that makes the document inaccessible if it has been accessed too many times in a period of time will have a different database implementation), we will choose a general case</li>
+            </ul>  
+      </h3>
+  
+  </mat-dialog-content>
+  <mat-dialog-actions align="end">
+    <button mat-raised-button mat-dialog-close color="primary">Ok</button>
+  </mat-dialog-actions>

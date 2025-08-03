@@ -1,0 +1,123 @@
+<div class="main">
+  <div class="main-container">
+    <div class="container">
+      <div *ngFor="let selection of selections; let i = index" class="selection-container">
+        <mat-form-field appearance="fill" *ngIf="i === 0 || selections[i - 1] !== null">
+          <mat-label>Model {{ i + 1 }}</mat-label>
+          <mat-select [(value)]="selections[i]" (selectionChange)="onSelectionChange(i, $event.value)">
+            <mat-option *ngFor="let option of availableOptions[i]" [value]="option">{{ option }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <!-- Div specific pentru fiecare opțiune selectată -->
+        <div *ngIf="selections[i]" class="option-content">
+          <div *ngIf="selections[i] === 'STaRAC'" class="small-container">
+            <div>
+              <mat-form-field appearance="fill" class="second-selection">
+                <mat-label>Condition</mat-label>
+                <mat-select (selectionChange)="onSelectionChangeSTaRAC(i, $event.value)" [value]="STaRAC_Options[0]">
+                  <mat-option *ngFor="let option of STaRAC_Options" [value]="option">{{ option }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+              <mat-icon class="material-icons" (click)="openSTARACDialog()" color="primary"
+                class="one-icon">info</mat-icon>
+            </div>
+          </div>
+
+          <div *ngIf="selections[i] === 'HBAC'" class="small-container">
+            <div>
+              <mat-form-field appearance="fill" class="second-selection">
+                <mat-label>Condition</mat-label>
+                <mat-select (selectionChange)="onSelectionChangeHBAC(i, $event.value)" [value]="HBAC_Options[0]">
+                  <mat-option *ngFor="let option of HBAC_Options" [value]="option">{{ option }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+              <mat-icon class="material-icons" (click)="openHBACDialog()" color="primary"
+                class="one-icon">info</mat-icon>
+            </div>
+          </div>
+
+          <div *ngIf="selections[i] === 'RBAC'" class="small-container">
+            <div>
+              <mat-form-field appearance="fill" class="second-selection">
+                <mat-label>Permisions on</mat-label>
+                <mat-select (selectionChange)="onSelectionChangeRBAC(i, $event.value)" [value]="RBAC_Options[0]">
+                  <mat-option *ngFor="let option of RBAC_Options" [value]="option">{{ option }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+              <mat-icon class="material-icons" (click)="openRBACDialog()" color="primary"
+                class="one-icon">info</mat-icon>
+            </div>
+          </div>
+
+          <div *ngIf="selections[i] === 'ABAC'" class="small-container">
+            <div>
+              <mat-form-field appearance="fill" class="second-selection">
+                <mat-label>Attributes on</mat-label>
+                <mat-select (selectionChange)="onSelectionChangeABAC(i, $event.value)" [value]="ABAC_Options[0]">
+                  <mat-option *ngFor="let option of ABAC_Options" [value]="option">{{ option }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+              <mat-icon class="material-icons" (click)="openABACDialog()" color="primary"
+                class="one-icon">info</mat-icon>
+            </div>
+          </div>
+
+          <div *ngIf="selections[i] === 'PBAC'" class="small-container">
+            <div>
+              <mat-form-field appearance="fill" class="second-selection">
+                <mat-label>Attributes on</mat-label>
+                <mat-select (selectionChange)="onSelectionChangePBAC(i, $event.value)" [value]="PBAC_Options[0]">
+                  <mat-option *ngFor="let option of PBAC_Options" [value]="option">{{ option }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+              <mat-icon class="material-icons" (click)="openPBACDialog()" color="primary"
+                class="one-icon">info</mat-icon>
+            </div>
+          </div>
+
+          <div *ngIf="selections[i] === 'RuBAC'" class="small-container">
+            <div>
+              <mat-form-field appearance="fill" class="second-selection">
+                <mat-label>Rules on</mat-label>
+                <mat-select (selectionChange)="onSelectionChangeRuBAC(i, $event.value)" [value]="RuBAC_Options[0]">
+                  <mat-option *ngFor="let option of RuBAC_Options" [value]="option">{{ option }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+              <mat-icon class="material-icons" (click)="openRuBACDialog()" color="primary"
+                class="one-icon">info</mat-icon>
+            </div>
+          </div>
+
+          <div *ngIf="selections[i] === 'DAC'" class="small-container">
+            <div>
+              <mat-form-field appearance="fill" class="second-selection" style="margin-right: 10px;">
+                <mat-label>Acces on</mat-label>
+                <mat-select (selectionChange)="onSelectionChangeDAC1(i, $event.value)" [value]="DAC_Options1[0]">
+                  <mat-option *ngFor="let option of DAC_Options1" [value]="option">{{ option }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+              <mat-form-field appearance="fill" class="second-selection">
+                <mat-label>Permision Type</mat-label>
+                <mat-select (selectionChange)="onSelectionChangeDAC2(i, $event.value)" [value]="DAC_Options2[0]">
+                  <mat-option *ngFor="let option of DAC_Options2" [value]="option">{{ option }}</mat-option>
+                </mat-select>
+              </mat-form-field>
+              <mat-icon class="material-icons" (click)="openDACDialog()" color="primary"
+                class="one-icon">info</mat-icon>
+            </div>
+          </div>
+          <!-- Adaugă mai multe div-uri pentru alte opțiuni după nevoie -->
+        </div>
+
+        <div *ngIf="selections[i]" class="line"></div>
+
+      </div>
+      <div class="button-container">
+        <button mat-raised-button color="primary" (click)="generateDiagram()">Generate</button>
+        <button mat-raised-button color="accent" (click)="clear()">Clear</button>
+      </div>
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,23 @@
+# Global ignores
+.DS_Store
+Thumbs.db
+
+# Node.js
+FE/node_modules/
+FE/dist/
+FE/.angular/
+FE/.env
+
+# Python
+BE/__pycache__/
+BE/*.pyc
+BE/env/
+BE/venv/
+BE/.env
+
+# Logs
+*.log
+
+# OS/IDE files
+.vscode/
+.idea/
