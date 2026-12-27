@@ -1,10 +1,13 @@
 <img width="940" height="635" alt="image" src="https://github.com/user-attachments/assets/d5cd2e4b-fd09-4be4-884d-1b3994a3c2e6" />
-<img width="734" height="369" alt="image" src="https://github.com/user-attachments/assets/704775de-4232-4cd2-8c7c-12e01b86fec2" />
-<img width="502" height="561" alt="image" src="https://github.com/user-attachments/assets/cb04e106-7243-4411-a5a8-80100d2b9980" />
+
+<img width="394" height="494" alt="image" src="https://github.com/user-attachments/assets/1abbfee7-3598-433a-81b2-8a9990139205" />
+
+<img width="1061" height="331" alt="image" src="https://github.com/user-attachments/assets/26c16c1f-d892-4045-98f0-0c029ae936ec" />
 
 
 
-<img width="3744" height="5616" alt="IMG_6768" src="https://github.com/user-attachments/assets/9f69832c-8f73-475a-bc12-b4e211f11e41" /># Implementation Approach for Access Control Models in an Electronic Document Management System
+
+
 
 This repository contains the back-end and front-end implementations of an educational system for exploring and visualizing various **information access control models** within the context of an **electronic document management system (EDMS)**.
 
